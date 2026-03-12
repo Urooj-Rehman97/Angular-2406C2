@@ -1,0 +1,43 @@
+<div class="conatainer mt-5">
+  <div class="row mt-5 justify-content-between">
+    <!-- Add Data -->
+    <div class="col-5">
+        <h1>Add User</h1>
+     <form action="" #form="ngForm" (submit)="insert(form.value)">
+        <input class="form-control" type="hidden" name="userId" [(ngModel)]="userId" id="" placeholder="UserId"><br>
+        <input class="form-control" type="text" name="userName" [(ngModel)]="UserObj.username" id="" placeholder="UserName"><br>
+        <input class="form-control" type="email" name="userEmail" [(ngModel)]="UserObj.useremail" id="" placeholder="UserEmail"><br>
+        @if(userId == ""){
+          <input class="btn btn-info" type="submit" value="Add Student">
+
+        }@else{
+          <input class="btn btn-info" type="submit" value="Update Student">
+
+        }
+     </form>
+    </div>
+
+    <!-- Display Data -->
+  <div class="col-5">
+    <h1>User Details</h1>
+    <table class="table table-bordered">
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Actions</th>
+      </tr>
+
+     @for (item of userList; track $index) {
+     <tr>
+      
+        <td>{{item.un}}</td>
+        <td>{{item.ue}}</td>
+        <td>
+            <button class="btn btn-warning me-3" (click)="update(item.id)">Edit</button>
+            <button class="btn btn-danger" (click)="del(item.id)">Delete</button>
+        </td>
+      </tr>}
+    </table>
+  </div>
+  </div>
+</div>

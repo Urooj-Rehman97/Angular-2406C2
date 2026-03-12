@@ -1,0 +1,25 @@
+<div class="container">
+    <div class="row">
+        <h1>Pipes in Angular</h1>
+        <div class="col-3">
+            <p>Default: {{coursename}}</p>
+            <p>After using Pipe: {{coursename | uppercase}}</p>
+        </div>
+
+        <div class="col-3">
+            <p>Default: {{currentDate}}</p>
+            <p>After using Pipe: {{currentDate | date:'dd-MMM-yyyy'}}</p>
+            <p>After using Pipe: {{currentDate | date:'hh:mm:ss'}}</p>
+        </div>
+        <div class="col-3">
+            <p>Default: {{student}}</p>
+            <p>After using Json Pipe: {{student | json}}</p>
+          
+        </div>
+        <div class="col-3">
+            <p>Default: {{address}}</p>
+            <p>After using Json Pipe: {{address | na}}</p>
+          
+        </div>
+    </div>
+</div>

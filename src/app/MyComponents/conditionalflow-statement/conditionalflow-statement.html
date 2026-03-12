@@ -1,0 +1,85 @@
+<div class="conatiner" appCopypaste>
+    <div class="row">
+        <h1 class="bg-primary-subtle">Conditional Flow Statement</h1>
+        <h2 class="bg-warning-subtle">IF and IF-else Statement</h2>
+        <div class="col-4">
+            @if(isVisible == true){
+                <div class="bg-info">
+                    <b>Hello World</b>
+                   </div>
+            }<br>
+            <button class="btn btn-info" (click)="show()">Show</button>
+
+        </div>
+
+        <!-- if elseif -->
+        <div class="col-4">
+            <select name="" id="" [(ngModel)]="day">
+                @for (d of days; track $index) {
+                    <option value="{{d}}">{{d}}</option>
+
+                }
+            </select>
+            @if(day == ""){
+                <h4>Select any Day</h4>
+            }@else if (day == "Monday") {
+                <h4>Monday</h4>
+
+            }
+            @else if (day == "Tuesday") {
+                <h4>Tuesday</h4>
+
+            }
+            @else if (day == "Wednesday") {
+                <h4>Wednesday</h4>
+
+            }
+            @else if (day == "Thursday") {
+                <h4>Thursday</h4>
+
+            }
+            @else if (day == "Friday") {
+                <h4>Friday</h4>
+
+            }
+            @else if (day == "Saturday") {
+                <h4>Saturday</h4>
+
+            }
+            @else if (day == "Sunday") {
+                <h4>Sunday</h4>
+
+            }
+        </div>
+    </div>
+
+    <div class="row">
+        <h2 class="bg-warning-subtle">For Loop</h2>
+        <div class="col-6 offset-3">
+            <h3 class="text-center bg-primary-subtle">Student Data</h3>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (item of student; track $index) {
+                        <tr>
+                            <td>{{$index+1}}</td>
+                            <td>{{item.StdName | na }}</td>
+                            <td>{{item.StdEmail | na}}</td>
+                            <td>
+                                <span *ngIf="item.isRegister" class="fw-bold text-success">Registered</span>
+                                <span *ngIf="!item.isRegister" class="fw-bold text-danger">Not Registered</span>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

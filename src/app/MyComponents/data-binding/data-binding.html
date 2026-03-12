@@ -1,0 +1,71 @@
+<div class="container">
+  <h1 class="m-3 text-center bg-primary">Data Binding</h1>
+  <!-- OneWay DataBinding -->
+  <h2 class="m-3 text-center bg-info">One Way Data Binding</h2>
+  <!-- Interpolation -->
+  <h3 class="m-3 text-center bg-warning-subtle">Interpolation</h3>
+  <p class="fw-bold">{{name}}</p>
+  <!-- PropertyBiding -->
+  <h3 class="m-3 text-center bg-primary-subtle">Property Binding</h3>
+  <p [class]="color">{{name}}</p>
+
+  <h3 class="m-3 text-center bg-primary-subtle">Event Binding</h3>
+  <input type="text" class="form-control" placeholder="UserName" [value]="n">
+  <button class="mt-3 btn btn-success" (click)="user()">Submit</button>
+  <br>
+  <select name="" id="" class="form-control">
+    <option value="Pakistan">Pakistan</option>
+    <option value="Turkey">Turkey</option>
+    <option value="China">China</option>
+  </select>
+
+  <button class="btn btn-warning mt-5" (click)="onchange()">Change</button>
+
+  <h2 class="m-3 text-center bg-info">Two Way Data Binding</h2>
+  <h3>{{title}}</h3>
+  <input type="text" name="" id="" class="form-control" [value]="title" [(ngModel)]="title">
+
+
+
+
+
+
+</div>
+<div class="container">
+  <h1 class="text-center">Theory</h1>
+  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nesciunt, eos natus consectetur nihil veniam ratione
+    fugit eaque in? Obcaecati, id perspiciatis. Magni voluptate, doloribus inventore, unde voluptates itaque eveniet est
+    id omnis delectus nisi? Rem, quos praesentium facilis aliquam a repellendus provident expedita fuga ipsam
+    consectetur. Ipsum molestias nihil alias. Nemo asperiores voluptates libero, laboriosam quam enim commodi aspernatur
+    ex sit nulla modi quaerat, aperiam omnis. Ex, ab. Repudiandae eum nobis ea! Quod iste, placeat quis tempore
+    similique, harum nesciunt, porro animi dolorem inventore cupiditate. Natus id architecto culpa vel nostrum numquam
+    magni deserunt esse ullam necessitatibus autem itaque hic iste consectetur aliquam illo mollitia, provident quod
+    odio praesentium quasi quisquam in neque maxime? Ducimus iure commodi numquam nihil architecto, tenetur officiis
+    quam pariatur sint deserunt perferendis accusantium obcaecati eum autem cupiditate dolore veniam distinctio. Quasi
+    itaque repudiandae totam quaerat doloribus eos reiciendis doloremque perspiciatis minus consectetur. Quis pariatur
+    totam illum esse nobis, sapiente, maxime possimus repellendus soluta similique, distinctio aliquid? Facilis corporis
+    assumenda porro veritatis quos delectus eos voluptas aperiam dolores sapiente, mollitia, harum vel doloremque
+    possimus odio temporibus qui esse dolore? Molestiae inventore voluptate asperiores possimus laborum adipisci
+    repellat provident quis nam voluptates porro reiciendis, amet perferendis corrupti expedita illum nostrum. Earum
+    perferendis sit facilis libero dolor numquam aperiam fugiat totam maiores at harum rem sint laboriosam qui,
+    distinctio laudantium velit illum nisi doloremque voluptas. Aliquam porro ullam, neque tenetur doloribus quisquam,
+    ad reprehenderit sint, harum ipsam quos recusandae quod magnam quaerat fuga id provident possimus temporibus. Optio
+    minus ea vitae totam, eligendi dolorum? Nostrum velit est architecto corrupti, recusandae nemo in maxime? Incidunt a
+    esse est voluptatibus, amet sequi fugit illum ipsam voluptatum distinctio, ipsa quaerat asperiores. Ex possimus
+    quidem pariatur provident, placeat repellat sunt quis vel, voluptatum accusantium ipsa voluptas magnam tenetur at
+    cum dolor? Iusto quod natus eligendi, nesciunt amet maiores sequi cum doloribus perspiciatis, tempore, eius adipisci
+    tempora cumque molestias corrupti praesentium? Error, corporis fuga. Ratione, eveniet molestiae nulla ipsum
+    laudantium repellat autem hic quod quas vero reprehenderit earum, sunt in nostrum. Debitis possimus fuga porro
+    repellat molestiae voluptatum hic, aliquam ullam ea. Temporibus dolor omnis voluptatem iste delectus excepturi
+    reprehenderit quae sequi quo at? Unde numquam quasi commodi deleniti assumenda aut fugiat inventore iste totam
+    corrupti? Voluptate voluptates impedit illum facere asperiores. Dignissimos molestias voluptate quis dicta ipsam
+    necessitatibus, quas a, sequi ab alias ad accusantium qui nostrum voluptas, quia dolores blanditiis vero aspernatur?
+    Incidunt qui eos expedita optio id odio consequatur delectus et. Delectus sunt molestias ratione hic repudiandae
+    ipsum eius eaque illum non provident, ad eveniet assumenda facere ut tempore obcaecati id laboriosam excepturi neque
+    iusto quisquam. Ut hic dolores soluta dolor laboriosam quaerat consectetur fuga dolorem cupiditate tempore eos,
+    accusantium nulla, atque odit fugiat autem. Blanditiis corporis quaerat consequatur, cumque ratione delectus amet
+    nostrum quos non vel. Necessitatibus, ad suscipit cupiditate optio doloremque nulla officiis reprehenderit numquam
+    officia odit ipsa accusantium minus architecto minima, quos vitae harum ullam repellat est? Aliquam animi
+    praesentium et neque quam! Maxime dolore similique quaerat!</p>
+</div>
+<router-outlet></router-outlet>

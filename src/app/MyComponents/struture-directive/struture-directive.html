@@ -1,0 +1,35 @@
+<div class="container">
+    <div class="row">
+        <h1 class="my-3 bg-warning-subtle">Directives</h1>
+        <h2 class="mb-3 bg-primary-subtle">Structure Directives</h2>
+        <h3 class="bg-info-subtle mb-3">*ngIf</h3>
+        <div class="col-3">
+            <div class="bg-info w-75" *ngIf="div1IsActive"><h1>Div 1</h1></div>
+            <button class="btn btn-success me-3" (click)="showDiv1()">Show</button> 
+            <button class="btn btn-danger" (click)="hideDiv1()">Hide</button>
+        </div>
+
+        <div class="col-4">
+            <input type="text" placeholder="Enter First Number" class="me-2" [(ngModel)]="firstValue">
+            <input type="text" placeholder="Enter Second Number"[(ngModel)]="secondValue"><br><br>
+            <button class="btn btn-warning w-75" (click)="checkValue()">Check</button><br><br>
+            <div [class]="bgColor">{{message}}</div>
+        </div>
+
+        <div class="col-4">
+            <input type="text" placeholder="Enter First Value"  class="me-2" [(ngModel)]="firstValue">
+            <input type="text" placeholder="Enter Second Value" [(ngModel)]="secondValue"><br><br>
+            <div class="bg-success" *ngIf="firstValue == secondValue">First Value is Equals to Second Value</div>
+        </div>
+    </div>
+
+    <div class="row">
+        <h3 class="bg-info-subtle mb-3">*ngFor</h3>
+        <div class="col-5">
+            <label for="">HDSE-I</label>
+            <select name="" id="" class="form-control" >
+                <option value="" *ngFor="let c of courses">{{c}}</option>
+            </select>
+        </div>
+    </div>
+</div>
